@@ -160,4 +160,4 @@ To make use of the full functionality of IIH, use the **Manage Data** Tab > **Mo
   
 ![MapOPCtoAsset](graphics/MapOPCtoAsset.png)
 
-This model will be the central information layer for all your applications. If you have IIH Essentials installed, you are also able to activate the **Storage** and **Cloud Sync** feature for tags in your asset model (Please be aware, that you need to activate the **Store** Checkbox to see incomming data).
+This model will be the central information layer for all your applications. If you have IIH Essentials installed, you are also able to activate the **Storage** and **Cloud Sync** feature for attributes in your asset model (Please be aware, that you need to activate the **Store** Checkbox to see incomming data as well as to store it and make it possible to synchronize it northbound).
